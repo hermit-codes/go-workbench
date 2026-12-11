@@ -11,6 +11,8 @@ func main() {
 	database := "PostgreSQL"
 	stack := language + " + " + framework + " + " + database
 	lessonsCompleted := 5
+	studyHours := 2.5
+	learningActive := true
 
 	fmt.Println("========================================")
 	fmt.Println("GO SOFTWARE ENGINEERING")
@@ -21,5 +23,7 @@ func main() {
 	fmt.Println("Stack:", stack)
 	fmt.Println("Objective:", objective)
 	fmt.Println("Lessons Completed:", lessonsCompleted)
+	fmt.Println("Study Hours:", studyHours)
+	fmt.Println("Learning Active:", learningActive)
 	fmt.Println("========================================")
 }
