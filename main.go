@@ -3,13 +3,30 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("========================================")
+	var developer string = "hermit-codes"
+	var specialization = "Go Backend Development"
+	objective := "Become an independent software engineer"
+	language := "Go"
+	framework := "Gin"
+	database := "PostgreSQL"
+	stack := language + " + " + framework + " + " + database
+	lessonsCompleted := 5
+	studyHours := 2.5
+	learningActive := true
+	var exercisesFailed int
+	const separator = "========================================"
+
+	fmt.Println(separator)
 	fmt.Println("GO SOFTWARE ENGINEERING")
-	fmt.Println("========================================")
+	fmt.Println(separator)
 	fmt.Println()
-	fmt.Println("Developer: hermit-codes")
-	fmt.Println("Specialization: Go Backend Development")
-	fmt.Println("Stack: Go + Gin + PostgreSQL")
-	fmt.Println("Objective: Become an independent software engineer.")
-	fmt.Println("========================================")
+	fmt.Println("Developer:", developer)
+	fmt.Println("Specialization:", specialization)
+	fmt.Println("Stack:", stack)
+	fmt.Println("Objective:", objective)
+	fmt.Println("Lessons Completed:", lessonsCompleted)
+	fmt.Printf("Study Hours: %.2f\n", studyHours)
+	fmt.Println("Learning Active:", learningActive)
+	fmt.Println("Exercises Failed:", exercisesFailed)
+	fmt.Println(separator)
 }
