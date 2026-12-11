@@ -10,7 +10,7 @@ func main() {
 	framework := "Gin"
 	database := "PostgreSQL"
 	stack := language + " + " + framework + " + " + database
-	lessonsCompleted := 5
+	lessonsCompleted := 8
 	lessonsCompleted += 2
 	lessonsCompleted++
 	studyHours := 2.5
@@ -50,6 +50,8 @@ func main() {
 	fmt.Println("Ready For Next Section:", readyForNextSection)
 	if lessonsRemaining > 0 {
 		fmt.Println("You still have lessons remaining. Keep learning!")
+	} else {
+		fmt.Println("Congratulations! All lessons completed!")
 	}
 	fmt.Println(separator)
 }
