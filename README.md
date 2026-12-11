@@ -62,6 +62,7 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.03.06 | [Comparison Operators](notes/01.03.06-comparison-operators.md)               |
 | 01.03.07 | [Logical Operators](notes/01.03.07-logical-operators.md)                     |
 | 01.03.08 | [Operator Precedence](notes/01.03.08-operator-precedence.md)                 |
+| 01.04.01 | [If Statements](notes/01.04.01-if-statements.md)                             |
 
 Next lesson: variables, constants, and primitive data types.
 

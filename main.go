@@ -48,5 +48,8 @@ func main() {
 	fmt.Println("Exercises Failed:", exercisesFailed)
 	fmt.Println("All Lessons Completed:", allLessonsCompleted)
 	fmt.Println("Ready For Next Section:", readyForNextSection)
+	if lessonsRemaining > 0 {
+		fmt.Println("You still have lessons remaining. Keep learning!")
+	}
 	fmt.Println(separator)
 }
