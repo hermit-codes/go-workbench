@@ -24,6 +24,8 @@ func main() {
 	leftoverLessons := totalLessons % lessonsPerSession
 	allLessonsCompleted := lessonsCompleted == totalLessons
 	readyForNextSection := allLessonsCompleted && learningActive
+	minutesPerLesson := 15
+	estimatedRemainingMinutes := (totalLessons - lessonsCompleted) * minutesPerLesson
 
 	fmt.Println(separator)
 	fmt.Println("GO SOFTWARE ENGINEERING")
@@ -35,6 +37,8 @@ func main() {
 	fmt.Println("Objective:", objective)
 	fmt.Println("Total Lessons:", totalLessons)
 	fmt.Println("Lessons Completed:", lessonsCompleted)
+	fmt.Println("Minutes Per Lesson:", minutesPerLesson)
+	fmt.Println("Estimated Remaining Minutes:", estimatedRemainingMinutes)
 	fmt.Println("Lessons Remaining:", lessonsRemaining)
 	fmt.Println("Lessons Per Session:", lessonsPerSession)
 	fmt.Println("Full Sessions:", fullSessions)
