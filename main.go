@@ -12,6 +12,7 @@ func main() {
 	stack := language + " + " + framework + " + " + database
 	lessonsCompleted := 5
 	lessonsCompleted += 2
+	lessonsCompleted++
 	studyHours := 2.5
 	learningActive := true
 	var exercisesFailed int

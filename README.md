@@ -58,6 +58,7 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.03.02 | [Integer Division](notes/01.03.02-integer-division.md)                       |
 | 01.03.03 | [Remainder Operator](notes/01.03.03-remainder-operator.md)                   |
 | 01.03.04 | [Compound Assignment](notes/01.03.04-compound-assignment.md)                 |
+| 01.03.05 | [Increment and Decrement](notes/01.03.05-increment-and-decrement.md)         |
 
 Next lesson: variables, constants, and primitive data types.
 
