@@ -22,6 +22,7 @@ func main() {
 	lessonsPerSession := 2
 	fullSessions := totalLessons / lessonsPerSession
 	leftoverLessons := totalLessons % lessonsPerSession
+	allLessonsCompleted := lessonsCompleted == totalLessons
 
 	fmt.Println(separator)
 	fmt.Println("GO SOFTWARE ENGINEERING")
@@ -40,5 +41,6 @@ func main() {
 	fmt.Printf("Study Hours: %.2f\n", studyHours)
 	fmt.Println("Learning Active:", learningActive)
 	fmt.Println("Exercises Failed:", exercisesFailed)
+	fmt.Println("All Lessons Completed:", allLessonsCompleted)
 	fmt.Println(separator)
 }
