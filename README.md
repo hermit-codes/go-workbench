@@ -56,6 +56,8 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.02.11 | [Formatted Output](notes/01.02.11-formatted-output.md)                       |
 | 01.03.01 | [Arithmetic Operators](notes/01.03.01-arithmetic-operators.md)               |
 | 01.03.02 | [Integer Division](notes/01.03.02-integer-division.md)                       |
+| 01.03.03 | [Remainder Operator](notes/01.03.03-remainder-operator.md)                   |
+| 01.03.04 | [Compound Assignment](notes/01.03.04-compound-assignment.md)                 |
 
 Next lesson: variables, constants, and primitive data types.
 
