@@ -54,6 +54,14 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.02.09 | [Zero Values](notes/01.02.09-zero-values.md)                                 |
 | 01.02.10 | [Constants](notes/01.02.10-constants.md)                                     |
 | 01.02.11 | [Formatted Output](notes/01.02.11-formatted-output.md)                       |
+| 01.03.01 | [Arithmetic Operators](notes/01.03.01-arithmetic-operators.md)               |
+| 01.03.02 | [Integer Division](notes/01.03.02-integer-division.md)                       |
+| 01.03.03 | [Remainder Operator](notes/01.03.03-remainder-operator.md)                   |
+| 01.03.04 | [Compound Assignment](notes/01.03.04-compound-assignment.md)                 |
+| 01.03.05 | [Increment and Decrement](notes/01.03.05-increment-and-decrement.md)         |
+| 01.03.06 | [Comparison Operators](notes/01.03.06-comparison-operators.md)               |
+| 01.03.07 | [Logical Operators](notes/01.03.07-logical-operators.md)                     |
+| 01.03.08 | [Operator Precedence](notes/01.03.08-operator-precedence.md)                 |
 
 Next lesson: variables, constants, and primitive data types.
 
