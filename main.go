@@ -14,10 +14,11 @@ func main() {
 	studyHours := 2.5
 	learningActive := true
 	var exercisesFailed int
+	const separator = "========================================"
 
-	fmt.Println("========================================")
+	fmt.Println(separator)
 	fmt.Println("GO SOFTWARE ENGINEERING")
-	fmt.Println("========================================")
+	fmt.Println(separator)
 	fmt.Println()
 	fmt.Println("Developer:", developer)
 	fmt.Println("Specialization:", specialization)
@@ -27,5 +28,5 @@ func main() {
 	fmt.Println("Study Hours:", studyHours)
 	fmt.Println("Learning Active:", learningActive)
 	fmt.Println("Exercises Failed:", exercisesFailed)
-	fmt.Println("========================================")
+	fmt.Println(separator)
 }

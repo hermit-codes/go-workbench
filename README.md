@@ -52,6 +52,7 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.02.07 | [Floating-Point Numbers](notes/01.02.07-floating-point-numbers.md)           |
 | 01.02.08 | [Booleans](notes/01.02.08-booleans.md)                                       |
 | 01.02.09 | [Zero Values](notes/01.02.09-zero-values.md)                                 |
+| 01.02.10 | [Constants](notes/01.02.10-constants.md)                                     |
 
 Next lesson: variables, constants, and primitive data types.
 
