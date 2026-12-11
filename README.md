@@ -66,6 +66,7 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.04.02 | [If and Else](notes/01.04.02-if-else.md)                                     |
 | 01.04.03 | [Else If](notes/01.04.03-else-if.md)                                         |
 | 01.04.03 | [Else If](notes/01.04.03-else-if.md)                                         |
+| 01.04.04 | [Combining Conditions](notes/01.04.04-combining-conditions.md)               |
 
 Next lesson: variables, constants, and primitive data types.
 

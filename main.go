@@ -48,12 +48,12 @@ func main() {
 	fmt.Println("Exercises Failed:", exercisesFailed)
 	fmt.Println("All Lessons Completed:", allLessonsCompleted)
 	fmt.Println("Ready For Next Section:", readyForNextSection)
-	if lessonsRemaining > 0 {
+	if lessonsCompleted < 0 || lessonsCompleted > totalLessons {
+		fmt.Println("Error: Invalid completed lesson count.")
+	} else if lessonsRemaining > 0 {
 		fmt.Println("You still have lessons remaining. Keep learning!")
-	} else if lessonsRemaining == 0 {
-		fmt.Println("Congratulations! All lessons completed!")
 	} else {
-		fmt.Println("Error: Completed lessons exceed total lessons11")
+		fmt.Println("Congratulations! All lessons completed!")
 	}
 	fmt.Println(separator)
 }
