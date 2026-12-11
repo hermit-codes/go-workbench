@@ -55,5 +55,9 @@ func main() {
 	} else {
 		fmt.Println("Congratulations! All lessons completed!")
 	}
+
+	if lessonsPerHour := float64(lessonsCompleted) / float64(studyHours); lessonsPerHour > 0 {
+		fmt.Printf("Lessons Per Hour: %.2f\n", (lessonsPerHour))
+	}
 	fmt.Println(separator)
 }
