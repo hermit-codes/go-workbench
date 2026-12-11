@@ -13,6 +13,7 @@ func main() {
 	lessonsCompleted := 5
 	studyHours := 2.5
 	learningActive := true
+	var exercisesFailed int
 
 	fmt.Println("========================================")
 	fmt.Println("GO SOFTWARE ENGINEERING")
@@ -25,5 +26,6 @@ func main() {
 	fmt.Println("Lessons Completed:", lessonsCompleted)
 	fmt.Println("Study Hours:", studyHours)
 	fmt.Println("Learning Active:", learningActive)
+	fmt.Println("Exercises Failed:", exercisesFailed)
 	fmt.Println("========================================")
 }

@@ -49,6 +49,8 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.02.04 | [Short Variable Declarations](notes/01.02.04-short-variable-declarations.md) |
 | 01.02.05 | [Strings and Concatenation](notes/01.02.05-strings.md)                       |
 | 01.02.06 | [Integers](notes/01.02.06-integers.md)                                       |
+| 01.02.07 | [Floating-Point Numbers](notes/01.02.07-floating-point-numbers.md)           |
+| 01.02.08 | [Booleans](notes/01.02.08-booleans.md)                                       |
 
 Next lesson: variables, constants, and primitive data types.
 
