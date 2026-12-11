@@ -1,0 +1,68 @@
+# Go Workbench
+
+A practical, project-based learning repository for developing independent software engineering skills with Go, Gin, and PostgreSQL.
+
+## Objective
+
+Build readable, maintainable, working software while learning Go from first principles. Introduce backend frameworks, databases, testing, deployment, and continuous integration incrementally as projects require them.
+
+## Technology stack
+
+- Go and the standard library — current focus
+- Gin and PostgreSQL — planned backend development
+- SQLite — introductory database lessons when appropriate
+- Git and GitHub — version control and collaboration
+- HTML, CSS, vanilla JavaScript, and HTMX — when needed
+- Docker and GitHub Actions — later development and deployment workflows
+
+## Current application
+
+A small command-line developer introduction utility demonstrating packages, imports, the main function, and sequential function calls.
+
+### Run locally
+
+From the repository root with a compatible Go toolchain installed:
+
+```bash
+go run .
+```
+
+### Format and build
+
+```bash
+go fmt .
+go build -o workbench .
+./workbench
+```
+
+The generated executable is excluded from version control by `.gitignore`.
+
+## Learning notes
+
+| Lesson | Topic |
+| --- | --- |
+| 00.01 | [Development environment](notes/00.01-environment-setup.md) |
+| 01.01 | [Go program structure](notes/01.01-go-program-structure.md) |
+
+Next lesson: variables, constants, and primitive data types.
+
+## Repository structure
+
+```text
+go-workbench/
+├── .gitignore
+├── go.mod
+├── main.go
+├── README.md
+└── notes/
+    ├── 00.01-environment-setup.md
+    └── 01.01-go-program-structure.md
+```
+
+## Learning workflow
+
+Study one manageable concept, implement a practical exercise, review and debug the implementation, document the lesson, and commit verified work using meaningful Git commit messages. Add architecture and dependencies only when they solve a real problem.
+
+## Author
+
+[hermit-codes](https://github.com/hermit-codes)
