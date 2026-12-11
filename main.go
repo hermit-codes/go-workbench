@@ -25,7 +25,7 @@ func main() {
 	fmt.Println("Stack:", stack)
 	fmt.Println("Objective:", objective)
 	fmt.Println("Lessons Completed:", lessonsCompleted)
-	fmt.Println("Study Hours:", studyHours)
+	fmt.Printf("Study Hours: %.2f\n", studyHours)
 	fmt.Println("Learning Active:", learningActive)
 	fmt.Println("Exercises Failed:", exercisesFailed)
 	fmt.Println(separator)
