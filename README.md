@@ -47,6 +47,7 @@ The generated executable is excluded from version control by `.gitignore`.
 | 01.02.02 | [Variable Assignment](notes/01.02.02-variable-assignment.md)                 |
 | 01.02.03 | [Type Inference](notes/01.02.03-type-inference.md)                           |
 | 01.02.04 | [Short Variable Declarations](notes/01.02.04-short-variable-declarations.md) |
+| 01.02.05 | [Strings and Concatenation](notes/01.02.05-strings.md)                       |
 
 Next lesson: variables, constants, and primitive data types.
 
