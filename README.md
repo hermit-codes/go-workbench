@@ -39,13 +39,14 @@ The generated executable is excluded from version control by `.gitignore`.
 
 ## Learning notes
 
-| Lesson   | Topic                                                           |
-| -------- | --------------------------------------------------------------- |
-| 00.01    | [Development environment](notes/00.01-environment-setup.md)     |
-| 01.01    | [Go program structure](notes/01.01-go-program-structure.md)     |
-| 01.02.01 | [Variable Declaration](notes/01.02.01-variable-declarations.md) |
-| 01.02.02 | [Variable Assignment](notes/01.02.02-variable-assignment.md)    |
-| 01.02.03 | [Type Inference](notes/01.02.03-type-inference.md)              |
+| Lesson   | Topic                                                                        |
+| -------- | ---------------------------------------------------------------------------- |
+| 00.01    | [Development environment](notes/00.01-environment-setup.md)                  |
+| 01.01    | [Go program structure](notes/01.01-go-program-structure.md)                  |
+| 01.02.01 | [Variable Declaration](notes/01.02.01-variable-declarations.md)              |
+| 01.02.02 | [Variable Assignment](notes/01.02.02-variable-assignment.md)                 |
+| 01.02.03 | [Type Inference](notes/01.02.03-type-inference.md)                           |
+| 01.02.04 | [Short Variable Declarations](notes/01.02.04-short-variable-declarations.md) |
 
 Next lesson: variables, constants, and primitive data types.
 
