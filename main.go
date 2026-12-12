@@ -56,8 +56,17 @@ func main() {
 		fmt.Println("Congratulations! All lessons completed!")
 	}
 
-	if lessonsPerHour := float64(lessonsCompleted) / float64(studyHours); lessonsPerHour > 0 {
-		fmt.Printf("Lessons Per Hour: %.2f\n", (lessonsPerHour))
+	if lessonsPerHour := float64(lessonsCompleted) / (studyHours); lessonsPerHour > 0 {
+		fmt.Printf("Lessons Per Hour: %.2f\n", lessonsPerHour)
+	}
+
+	switch database {
+	case "PostgreSQL":
+		fmt.Println("Database Type: Client-server relational database")
+	case "SQLite":
+		fmt.Println("Database Type: Embedded relational database")
+	default:
+		fmt.Println("Database Type: Unsupported database")
 	}
 	fmt.Println(separator)
 }
