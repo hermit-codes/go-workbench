@@ -48,5 +48,25 @@ func main() {
 	fmt.Println("Exercises Failed:", exercisesFailed)
 	fmt.Println("All Lessons Completed:", allLessonsCompleted)
 	fmt.Println("Ready For Next Section:", readyForNextSection)
+	if lessonsCompleted < 0 || lessonsCompleted > totalLessons {
+		fmt.Println("Error: Invalid completed lesson count.")
+	} else if lessonsRemaining > 0 {
+		fmt.Println("You still have lessons remaining. Keep learning!")
+	} else {
+		fmt.Println("Congratulations! All lessons completed!")
+	}
+
+	if lessonsPerHour := float64(lessonsCompleted) / (studyHours); lessonsPerHour > 0 {
+		fmt.Printf("Lessons Per Hour: %.2f\n", lessonsPerHour)
+	}
+
+	switch database {
+	case "PostgreSQL":
+		fmt.Println("Database Type: Client-server relational database")
+	case "SQLite":
+		fmt.Println("Database Type: Embedded relational database")
+	default:
+		fmt.Println("Database Type: Unsupported database")
+	}
 	fmt.Println(separator)
 }
